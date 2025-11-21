@@ -1,0 +1,11 @@
+package com.gameficating.model;
+
+import jakarta.persistence.Entity;
+import jakarta.persistence.Table;
+
+@Entity
+@Table(name = "admin")
+public class Admin 
+{
+
+}
